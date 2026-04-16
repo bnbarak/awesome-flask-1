@@ -214,6 +214,7 @@
 - [Flask-Sitemap](https://flask-sitemap.readthedocs.io) - Sitemap generation.
 - [Flask-SocketIO](https://flask-socketio.readthedocs.io) - Socket.IO integration.
 - [Flask-SSE](https://flask-sse.readthedocs.io) - Streaming with flask.
+- [simplehook-flask](https://simplehook.dev/) - Receive webhooks at a stable URL in your Flask app with one line of code.
 
 ## Resources
 
